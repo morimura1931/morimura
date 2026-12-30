@@ -175,6 +175,15 @@ header{padding:0 18px}
 html.page-covered .page-veil{opacity:1;pointer-events:auto;transition:opacity .36s ease-in-out}
 html.page-arriving .page-veil{opacity:1;pointer-events:auto;transition:none}
 @media(prefers-reduced-motion:reduce){.page-veil{display:none!important;transition:none!important}}
+
+/* A concise philosophy section, linking the chef's career to the menu. */
+.chef-philosophy{padding:0 0 clamp(74px,10vw,125px);background:var(--paper)}
+.chef-philosophy .wrap{max-width:1240px}
+.chef-philosophy-inner{display:grid;grid-template-columns:minmax(0,.8fr) minmax(0,1fr);align-items:start;gap:clamp(36px,7vw,106px);border-top:1px solid #ad987285;padding-top:clamp(36px,5vw,66px)}
+.chef-philosophy h2{font-size:clamp(27px,3vw,42px);line-height:1.55}
+.chef-philosophy-copy p{font-size:15px;line-height:2.2;letter-spacing:.06em}
+.chef-philosophy-copy p+p{margin-top:20px}
+@media(max-width:820px){.chef-philosophy-inner{grid-template-columns:1fr;gap:22px}.chef-philosophy-copy p{font-size:15px;line-height:2.1}}
 </style><script>if(!matchMedia("(prefers-reduced-motion: reduce)").matches)document.documentElement.classList.add("page-arriving");</script>
 <link rel="canonical" href="https://morimura1931.github.io/morimura/resonance/chef.html">
 <meta property="og:type" content="website">
@@ -202,6 +211,10 @@ html.page-arriving .page-veil{opacity:1;pointer-events:auto;transition:none}
 <p class="bio-text">大学時代、アルバイト先のフランス料理店で、その奥深さと魅力に心を奪われる。料理人として生きることを決意し、大学2年次に中退。フランス料理の世界へと足を踏み入れる。</p>
 <p class="bio-text">国内各地のフランス料理店で研鑽を積んだ後、渡仏。リヨン、ブルゴーニュ地方での3年間の修業を通じ、伝統的な調理技法や、土地の食材を尊重する料理哲学を学ぶ。</p>
 <p class="bio-text">帰国後、さらなる経験を重ね、故郷である奈良にRésonance Naraを開業。フランスで培った技法と奈良の豊かな食材を掛け合わせ、この土地だからこそ生み出せる一皿を追求している。</p>
+</div></div></section>
+<section class="chef-philosophy" aria-labelledby="philosophy-title"><div class="wrap"><div class="chef-philosophy-inner">
+<div><p class="eyebrow">Philosophy</p><h2 id="philosophy-title">食材の個性を、<br>技法で引き出す。</h2></div>
+<div class="chef-philosophy-copy"><p>季節によって表情を変える大和野菜。繊細な口当たりを生み出す吉野葛。香り豊かな大和茶。</p><p>フランス料理の技法は、食材の個性を覆い隠すためではなく、その魅力を引き出すためにあると考えています。</p></div>
 </div></div></section>
 <section class="chef-message section"><div class="wrap"><p class="eyebrow">Message</p><h2>シェフからのご挨拶</h2>
 <div class="chef-message-copy"><p>フランスで学んだのは、技術だけではありません。</p>
